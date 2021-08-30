@@ -1,0 +1,1 @@
+![Schematic](https://raw.githubusercontent.com/andrenho/fortuna/master/fortuna-2/photos/schematic.png)
