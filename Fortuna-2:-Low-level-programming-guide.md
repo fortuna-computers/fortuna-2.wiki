@@ -4,7 +4,7 @@
 and then start executing.
 2. ROM code will then copy itself to position `0x200` and jump there, since the first 512 bytes are reserved for exchanging
 data with the SDCard.
-3. The ROM will then look for the file KERNEL.BIN from the root directory in the SDCard, load it to position `0x400` and
+3. The ROM will then look for the file KERNEL.BIN from the root directory in the SDCard, load it to position `0x6000` and
 jump there to start executing the operating system.
 
 ## Terminal output (video text out)
